@@ -4,9 +4,15 @@ title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: textarea
-    id: description
+    id: problem
     attributes:
-      label: What happened?
+      label: Incorrect behavior?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Expected behavior?
     validations:
       required: true
   - type: textarea
