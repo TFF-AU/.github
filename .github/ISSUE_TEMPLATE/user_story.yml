@@ -1,0 +1,60 @@
+name: User story
+description: A piece of value for a user, broken into tasks
+title: "[Story]: "
+type: User Story
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe **who** wants **what** and **why**. Keep it about user value, not implementation.
+        Break the work into tasks afterwards and add them as sub-issues.
+  - type: input
+    id: as_a
+    attributes:
+      label: As a…
+      description: Who is the user or role?
+      placeholder: e.g. warehouse manager
+    validations:
+      required: true
+  - type: textarea
+    id: i_want
+    attributes:
+      label: I want…
+      description: What do they want to be able to do?
+      placeholder: e.g. to see all pending orders on one screen
+    validations:
+      required: true
+  - type: textarea
+    id: so_that
+    attributes:
+      label: So that…
+      description: Why does it matter to them? What problem does it solve?
+      placeholder: e.g. I can plan the day's picking without opening each order
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Concrete, testable conditions. Given/When/Then works well.
+      value: |
+        - [ ] Given …, when …, then …
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: points
+    attributes:
+      label: Story points
+      options: ["1", "2", "3", "5", "8", "13", "Not estimated"]
+      default: 6
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: ["Must have", "Should have", "Could have", "Won't have (this time)"]
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / designs / links
+      description: Mockups, related issues, open questions.
