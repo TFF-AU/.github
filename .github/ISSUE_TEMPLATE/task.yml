@@ -18,7 +18,7 @@ body:
     validations:
       required: true
   - type: textarea
-    id: background
+    id: acceptance
     attributes:
       label: Acceptance criteria
       description: When is the work to be considered done?
