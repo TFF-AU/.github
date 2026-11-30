@@ -1,0 +1,75 @@
+name: Feature
+description: A larger piece of functionality, broken down into user stories
+title: "[Feature]: "
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the feature at a high level: the problem, the goal and the scope.
+        Once it's agreed, break it into user stories and add them as sub-issues.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences on what this feature is.
+      placeholder: e.g. An order overview dashboard for warehouse staff
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / opportunity
+      description: What problem does this solve, and for whom? Why now?
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal & success criteria
+      description: How will we know the feature succeeded? Measurable if possible.
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: in_scope
+    attributes:
+      label: In scope
+      description: What this feature includes.
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of scope
+      description: What it deliberately does not include, to prevent scope creep.
+  - type: textarea
+    id: stories
+    attributes:
+      label: Initial user stories
+      description: A rough list to start from. Create them as sub-issues with the User story template.
+      placeholder: |
+        - As a warehouse manager, I want to filter orders by status…
+        - As a picker, I want to mark an order as started…
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: ["Critical", "High", "Medium", "Low"]
+  - type: input
+    id: target
+    attributes:
+      label: Target release / milestone
+      placeholder: e.g. Q1 2027, v2.0
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies & risks
+      description: Other teams, systems, unknowns or technical risks.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / designs / links
+      description: Mockups, specs, related issues, discussions.
