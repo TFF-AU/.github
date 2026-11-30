@@ -1,0 +1,32 @@
+name: Task
+description: A concrete piece of work, usually part of a user story or feature
+title: "[Task]: "
+type: Task
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to be done?
+      description: Describe the work clearly enough that someone else could pick it up.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+      description: How do we know this task is complete?
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Related story / feature
+      description: Link or number of the parent issue, if any (e.g. #42)
+  - type: dropdown
+    id: estimate
+    attributes:
+      label: Estimate
+      options: ["< 1 hour", "Half day", "1 day", "2–3 days", "More (consider splitting)"]
